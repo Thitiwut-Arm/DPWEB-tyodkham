@@ -1,0 +1,71 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #fafafa;
+	text-align: center;
+}
+
+h1 {
+	font-size: 1.4em;
+}
+
+.card {
+	width: 260px;
+	margin: 20px auto;
+	border-collapse: collapse;
+	border: none;
+	background-color: white;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.card td {
+	border: none;
+	padding: 0;
+	text-align: center;
+}
+
+.profile {
+	width: 100%;
+	display: block;
+}
+
+.login {
+	padding: 16px 0 4px;
+	font-size: 1.6em;
+	font-weight: bold;
+}
+
+.desc {
+	color: #999;
+	font-size: 0.8em;
+	padding: 4px 0;
+}
+
+.school {
+	font-size: 0.85em;
+	padding: 8px 0;
+}
+
+.social {
+	padding: 8px 0 16px;
+}
+
+.social img {
+	width: 20px;
+	height: 20px;
+	margin: 0 5px;
+}
+
+.contact-cell {
+	background-color: black;
+}
+
+.contact {
+	display: block;
+	padding: 12px 0;
+	color: white;
+	text-decoration: none;
+}
+
+.contact:hover {
+	background-color: #333;
+}
