@@ -1,0 +1,1 @@
+printf 'ls -m -p\n' > midLS
