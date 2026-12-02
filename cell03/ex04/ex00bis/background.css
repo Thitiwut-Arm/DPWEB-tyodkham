@@ -1,0 +1,13 @@
+body {
+	margin: 0;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+button {
+	padding: 14px 28px;
+	font-size: 1.2em;
+	cursor: pointer;
+}

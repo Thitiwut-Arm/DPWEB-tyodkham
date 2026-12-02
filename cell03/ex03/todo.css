@@ -1,0 +1,26 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+}
+
+#new {
+	padding: 10px 20px;
+	font-size: 1em;
+	cursor: pointer;
+}
+
+#ft_list {
+	margin-top: 20px;
+}
+
+#ft_list div {
+	padding: 10px;
+	margin-bottom: 6px;
+	background-color: #eef;
+	border: 1px solid #99c;
+	cursor: pointer;
+}
+
+#ft_list div:hover {
+	background-color: #fdd;
+}
