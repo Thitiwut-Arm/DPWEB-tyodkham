@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Bangkok Street Food Guide</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<nav id="navbar">
+		<a class="brand" href="#home">BKK Eats</a>
+		<button id="menu-btn" aria-label="Toggle menu">&#9776;</button>
+		<ul id="nav-links">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#dishes">Dishes</a></li>
+			<li><a href="#tips">Tips</a></li>
+			<li><a href="#about">About</a></li>
+			<li><button id="theme-btn">Dark mode</button></li>
+		</ul>
+	</nav>
+
+	<header id="home">
+		<img src="images/hero.jpg" alt="Street food stall in Bangkok at night">
+		<div class="hero-text">
+			<h1>Bangkok Street Food Guide</h1>
+			<p>Five dishes you should try before leaving the city.</p>
+		</div>
+	</header>
+
+	<main>
+		<section id="dishes">
+			<h2>Must-try dishes</h2>
+			<div class="filters">
+				<button class="filter active" data-filter="all">All</button>
+				<button class="filter" data-filter="spicy">Spicy</button>
+				<button class="filter" data-filter="mild">Mild</button>
+				<button class="filter" data-filter="sweet">Sweet</button>
+			</div>
+			<div class="cards">
+				<article class="card" data-type="spicy">
+					<h3>Pad Krapow</h3>
+					<p>Stir-fried minced pork or chicken with holy basil and chilies, served over rice with a fried egg.</p>
+				</article>
+				<article class="card" data-type="spicy">
+					<h3>Som Tam</h3>
+					<p>Green papaya salad pounded in a mortar with lime, garlic, chili and peanuts. Ask for it "not spicy" if you are unsure.</p>
+				</article>
+				<article class="card" data-type="mild">
+					<h3>Khao Man Gai</h3>
+					<p>Chicken poached in broth and served on rice cooked in the same broth, with a ginger and soybean dipping sauce.</p>
+				</article>
+				<article class="card" data-type="mild">
+					<h3>Moo Ping</h3>
+					<p>Grilled pork skewers marinated in coconut milk and garlic, usually eaten with sticky rice for breakfast.</p>
+				</article>
+				<article class="card" data-type="sweet">
+					<h3>Mango Sticky Rice</h3>
+					<p>Ripe mango with sticky rice soaked in sweet coconut cream. Best from March to June, when mangoes are in season.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="tips">
+			<h2>Tips for eating on the street</h2>
+			<ul class="tips">
+				<li>Choose stalls with a queue of locals. Busy stalls mean fresh food.</li>
+				<li>Carry small bills and coins, since most stalls are cash only.</li>
+				<li>Say "mai phet" (not spicy) if you cannot handle chili.</li>
+				<li>Drink bottled water and avoid ice from unknown sources.</li>
+			</ul>
+		</section>
+
+		<section id="about">
+			<h2>About this site</h2>
+			<p>This site was built for the Discovery Piscine Rush by two students at 42 Bangkok, using HTML, CSS and JavaScript.</p>
+		</section>
+	</main>
+
+	<footer>&copy; 2026 login1 &amp; login2</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
