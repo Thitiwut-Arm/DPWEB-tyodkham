@@ -1,0 +1,2 @@
+printf "login1\nlogin2\n" > auteur
+cat -e auteur
